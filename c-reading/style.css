@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Cambridge Reading (C10-C17) Stylesheet (Light & Dark Mode - Synced with AppColors)
+   Full Reading Review Stylesheet (Light & Dark Mode - Synced with AppColors)
    ========================================================================== */
 
 :root {
@@ -272,7 +272,8 @@ img {
 }
 
 .et_pb_toggle_content em {
-    color: var(--text-muted);
+    color: var(--text-strong);
+    font-weight: 500;
     font-style: italic;
 }
 
